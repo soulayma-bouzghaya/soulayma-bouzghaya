@@ -1,8 +1,7 @@
-## Hi there 👋
-
 # Soulayma Bouzghaya
 
 Engineering student at TEK-UP | Business Intelligence graduate
+
 Based in Tunis, Tunisia
 
 ## About me
