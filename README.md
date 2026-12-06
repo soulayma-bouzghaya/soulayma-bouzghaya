@@ -1,16 +1,23 @@
 ## Hi there 👋
 
-<!--
-**soulayma-bouzghaya/soulayma-bouzghaya** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Soulayma Bouzghaya
 
-Here are some ideas to get you started:
+Engineering student at TEK-UP | Business Intelligence graduate
+Based in Tunis, Tunisia
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+I am studying in the engineering cycle at TEK-UP, after a Bachelor's degree in Business Computing, specialising in Business Intelligence, from FSEGT, University of Tunis El Manar.
+
+## Interests
+- Software development
+- Data
+- Artificial intelligence
+
+## Technologies I use
+Angular · TypeScript · JavaScript · Node.js · Express.js · MongoDB · Git
+
+## What's next
+I am building new projects related to my engineering studies. They will appear here as I publish them.
+
+## Connect
+[LinkedIn](https://www.linkedin.com/in/soulayma-bouzghaya)
